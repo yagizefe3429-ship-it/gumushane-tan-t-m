@@ -1,0 +1,190 @@
+/* ---------- Renkler (istersen sadece burayı değiştir) ---------- */
+:root {
+  --ana: #1f4e9c;
+  --ana-koyu: #14263f;
+  --vurgu: #f2b134;
+  --arka: #f2f4f7;
+  --yazi: #2b2f36;
+}
+
+/* ---------- Genel ayarlar ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--arka);
+  color: var(--yazi);
+  line-height: 1.7;
+}
+
+/* ---------- Üst bölüm ve menü ---------- */
+header {
+  background: linear-gradient(135deg, var(--ana), var(--ana-koyu));
+  color: white;
+  text-align: center;
+  padding: 20px 20px 70px;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 45px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Ana içerik ---------- */
+main {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+main h2 {
+  color: var(--ana);
+  margin-bottom: 12px;
+}
+
+/* ---------- Kartlar ---------- */
+.kart {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.kart:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.kart-alani {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.kart-alani .kart {
+  margin-bottom: 0;
+}
+
+.kart img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.kart ul,
+.kart ol {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+.kart li {
+  margin-bottom: 6px;
+}
+
+/* ---------- İletişim formu (sonraki adımda kullanacağız) ---------- */
+form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c8cdd5;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--ana);
+  border-color: var(--ana);
+}
+
+button {
+  margin-top: 20px;
+  background-color: var(--ana);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: var(--ana-koyu);
+}
+
+/* ---------- Alt bölüm ---------- */
+footer {
+  background-color: var(--ana-koyu);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+
+/* ---------- Telefon uyumu ---------- */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 2.1rem;
+  }
+
+  nav a {
+    padding: 6px 12px;
+  }
+
+  .form-kutusu {
+  background-color: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+}
